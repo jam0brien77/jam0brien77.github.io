@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project — James O'Brien</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="inner wrap">
+    <a href="index.html" class="mono" style="font-size:15px;font-weight:600;letter-spacing:0.04em;color:var(--text)">J. O'BRIEN</a>
+    <div class="links mono">
+      <a href="about.html">ABOUT</a>
+      <a href="projects.html" class="active">PROJECTS</a>
+      <a href="leadership.html">LEADERSHIP</a>
+      <a href="education.html">EDUCATION</a>
+      <a href="#contact">CONTACT</a>
+    </div>
+  </div>
+</nav>
+
+<section>
+  <div class="wrap" id="project-root">
+    <a href="projects.html" class="back-link mono">All projects</a>
+
+    <div class="proj-tag mono" id="proj-tag"></div>
+    <h2 style="font-size:28px;font-weight:800;margin-top:8px" id="proj-title"></h2>
+    <div style="font-size:14px;color:var(--muted);margin-top:6px" id="proj-role"></div>
+
+    <div class="gallery" id="proj-gallery"></div>
+
+    <p style="margin:0;font-size:15px;line-height:1.75;color:#C7C7CA;white-space:pre-line;max-width:760px" id="proj-detail"></p>
+
+    <div class="spec" id="proj-specs" style="max-width:520px"></div>
+
+    <div class="report-section">
+      <div class="mono label">PROJECT REPORT</div>
+      <h3 style="font-size:18px;margin-bottom:16px">Full CDR / PDR write-up</h3>
+      <div id="proj-report"></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact" style="border-top:1px solid var(--border);padding:40px 0;margin-top:24px">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+    <div style="font-size:13px;color:var(--muted-2)">James O'Brien · <a id="footer-email" href="#"></a></div>
+    <div class="mono" style="font-size:12px;color:var(--muted-2)">Portfolio updated as projects progress.</div>
+  </div>
+</footer>
+
+<script src="site-data.js"></script>
+<script src="common.js"></script>
+<script>
+  renderProjectPage();
+  renderFooterEmail();
+</script>
+</body>
+</html>

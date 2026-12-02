@@ -40,53 +40,94 @@ function renderAbout() {
   document.getElementById('about-text').textContent = SITE.about.text;
 }
 
+/* Projects grid — each card links to its own dedicated page. */
 function renderProjects() {
   const grid = document.getElementById('projects-grid');
   if (!grid) return;
-  PROJECTS.forEach((p, i) => {
+  PROJECTS.forEach((p) => {
     const card = el(`
-      <div class="card-sm proj-card" data-index="${i}">
+      <a href="project.html?id=${encodeURIComponent(p.id)}" class="card-sm proj-card">
         <div class="proj-thumb"><img src="${p.thumb}" alt="${p.title}" onerror="this.parentElement.style.display='none'"></div>
         <div class="proj-tag mono">${p.tag}</div>
         <h4 style="font-size:16px;margin-top:6px;margin-bottom:8px">${p.title}</h4>
         <p style="margin:0;font-size:14px;line-height:1.55;color:var(--muted)">${p.summary}</p>
-      </div>
+      </a>
     `);
-    card.addEventListener('click', () => openModal(i));
     grid.appendChild(card);
-  });
-
-  document.getElementById('modal-close').addEventListener('click', closeModal);
-  document.getElementById('modal-overlay').addEventListener('click', (e) => {
-    if (e.target.id === 'modal-overlay') closeModal();
-  });
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeModal();
   });
 }
 
-function openModal(i) {
-  const p = PROJECTS[i];
-  document.getElementById('modal-tag').textContent = p.tag;
-  document.getElementById('modal-title').textContent = p.title;
-  document.getElementById('modal-role').textContent = p.role;
-  document.getElementById('modal-detail').textContent = p.detail;
-  const thumb = document.getElementById('modal-thumb');
-  const thumbWrap = document.getElementById('modal-thumb-wrap');
-  thumbWrap.style.display = '';
-  thumb.src = p.thumb;
+/* Individual project page — reads ?id=<slug> from the URL, looks the
+   project up in PROJECTS, and renders header, image gallery, detail
+   text, specs, and (if the file exists) an embedded scrollable PDF of
+   the project's report. */
+function renderProjectPage() {
+  const root = document.getElementById('project-root');
+  if (!root) return;
 
-  const specsWrap = document.getElementById('modal-specs');
-  specsWrap.innerHTML = '';
+  const id = new URLSearchParams(window.location.search).get('id');
+  const p = PROJECTS.find(proj => proj.id === id);
+
+  if (!p) {
+    root.innerHTML = `
+      <p class="mono" style="color:var(--muted)">Project not found.</p>
+      <a href="projects.html" class="back-link">All projects</a>
+    `;
+    return;
+  }
+
+  document.title = p.title + ' — James O\'Brien';
+
+  document.getElementById('proj-tag').textContent = p.tag;
+  document.getElementById('proj-title').textContent = p.title;
+  document.getElementById('proj-role').textContent = p.role;
+  document.getElementById('proj-detail').textContent = p.detail;
+
+  const gallery = document.getElementById('proj-gallery');
+  const count = p.galleryCount || 0;
+  for (let n = 1; n <= count; n++) {
+    const path = `images/projects/${p.id}/${n}.jpg`;
+    gallery.appendChild(el(`
+      <div class="gallery-shot">
+        <img src="${path}" alt="${p.title} photo ${n}"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div class="photo-placeholder">Photo ${n} —<br>${path}</div>
+      </div>
+    `));
+  }
+
+  const specsWrap = document.getElementById('proj-specs');
   p.specs.forEach(([k, v]) => {
     specsWrap.appendChild(el(`<div class="k">${k}</div>`));
     specsWrap.appendChild(el(`<div>${v}</div>`));
   });
 
-  document.getElementById('modal-overlay').classList.add('open');
+  renderProjectReport(p);
 }
 
-function closeModal() {
-  const overlay = document.getElementById('modal-overlay');
-  if (overlay) overlay.classList.remove('open');
+/* Checks whether the report PDF exists (same-origin HEAD request — no
+   CORS issue on GitHub Pages) and embeds a scrollable in-browser
+   viewer if so, otherwise shows a placeholder naming the expected path. */
+async function renderProjectReport(p) {
+  const wrap = document.getElementById('proj-report');
+  if (!wrap || !p.report) return;
+
+  let exists = false;
+  try {
+    const res = await fetch(p.report, { method: 'HEAD', cache: 'no-store' });
+    exists = res.ok;
+  } catch (e) {
+    exists = false;
+  }
+
+  if (exists) {
+    wrap.innerHTML = `
+      <iframe class="report-frame" src="${p.report}#view=FitH" title="${p.title} report"></iframe>
+      <a class="report-download mono" href="${p.report}" target="_blank" rel="noopener">Open full report ↗</a>
+    `;
+  } else {
+    wrap.innerHTML = `
+      <div class="report-placeholder mono">REPORT NOT YET ADDED — ${p.report}</div>
+    `;
+  }
 }
