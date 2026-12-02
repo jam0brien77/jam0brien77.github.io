@@ -5,84 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>James O'Brien — Engineering Portfolio</title>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --accent:#E5484D;
-    --bg:#0A0A0B;
-    --bg-2:#131315;
-    --panel:#161618;
-    --text:#EDEDEE;
-    --muted:#9A9A9E;
-    --muted-2:#76767A;
-    --border:rgba(255,255,255,0.1);
-  }
-  *{box-sizing:border-box}
-  body{
-    margin:0;
-    background-color:var(--bg);
-    background-image:radial-gradient(circle at 50% 0%, var(--bg-2) 0%, var(--bg) 55%);
-    color:var(--text);
-    font-family:'Manrope',system-ui,sans-serif;
-  }
-  a{color:var(--accent);text-decoration:none}
-  a:hover{color:#FF6B6F}
-  .mono{font-family:'IBM Plex Mono',monospace}
-  .wrap{max-width:1120px;width:100%;margin:0 auto;padding-left:24px;padding-right:24px}
-  .card{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:28px}
-  .card-sm{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:22px}
-  .label{font-size:13px;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
-  .btn-solid{background:var(--accent);color:#0A0A0B;padding:12px 20px;border-radius:4px;font-weight:700;font-size:13px;letter-spacing:0.04em;display:inline-block}
-  .btn-outline{border:1px solid rgba(255,255,255,0.22);color:var(--text);padding:12px 20px;border-radius:4px;font-size:13px;letter-spacing:0.04em;display:inline-block}
-  .stats{display:grid;grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:6px;overflow:hidden}
-  .stat{background:#0E0E10;padding:20px}
-  .stat-num{font-family:'IBM Plex Mono',monospace;font-size:24px;font-weight:600;color:var(--accent)}
-  .stat-label{font-size:13px;color:var(--muted);margin-top:4px}
-  .grid-cards{display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:20px}
-  nav{position:sticky;top:0;z-index:20;width:100%;background:rgba(10,10,11,0.88);border-bottom:1px solid var(--border);backdrop-filter:blur(6px)}
-  nav .inner{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:16px 24px}
-  nav .links{display:flex;flex-wrap:wrap;gap:24px;align-items:center;font-size:13px;letter-spacing:0.03em}
-  section{padding:56px 0}
-  h1,h2,h3,h4{margin:0}
-
-  /* photo frames with graceful placeholder fallback */
-  .photo-frame{position:relative;border-radius:8px;overflow:hidden;border:1px solid var(--border);background:#0E0E10}
-  .photo-frame img{width:100%;height:100%;object-fit:cover;display:block}
-  .photo-placeholder{display:none;align-items:center;justify-content:center;text-align:center;height:100%;min-height:220px;font-size:12px;color:var(--muted-2);letter-spacing:0.03em;padding:20px}
-
-  /* project gallery */
-  .proj-card{cursor:pointer;transition:border-color .15s ease, transform .15s ease}
-  .proj-card:hover{border-color:rgba(229,72,77,0.5);transform:translateY(-2px)}
-  .proj-tag{font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)}
-  .proj-thumb{width:100%;aspect-ratio:16/9;border-radius:6px;overflow:hidden;border:1px solid var(--border);background:#0E0E10;margin-bottom:14px}
-  .proj-thumb img{width:100%;height:100%;object-fit:cover;display:block}
-
-  /* modal */
-  .modal-overlay{position:fixed;inset:0;background:rgba(4,4,5,0.82);display:none;align-items:flex-start;justify-content:center;padding:40px 20px;overflow-y:auto;z-index:50}
-  .modal-overlay.open{display:flex}
-  .modal{background:var(--panel);border:1px solid rgba(255,255,255,0.14);border-radius:10px;max-width:680px;width:100%;padding:32px;position:relative}
-  .modal-close{position:absolute;top:18px;right:18px;background:none;border:1px solid rgba(255,255,255,0.2);color:var(--text);width:32px;height:32px;border-radius:6px;cursor:pointer;font-size:16px;line-height:1}
-  .spec{display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:8px 20px;font-family:'IBM Plex Mono',monospace;font-size:13px;padding-top:14px;margin-top:14px;border-top:1px solid var(--border)}
-  .spec .k{color:var(--muted)}
-
-  @media (max-width:700px){ section{padding:40px 0} }
-</style>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <nav>
   <div class="inner wrap">
-    <a href="#top" class="mono" style="font-size:15px;font-weight:600;letter-spacing:0.04em;color:var(--text)">J. O'BRIEN</a>
+    <a href="index.html" class="mono" style="font-size:15px;font-weight:600;letter-spacing:0.04em;color:var(--text)">J. O'BRIEN</a>
     <div class="links mono">
-      <a href="#about">ABOUT</a>
-      <a href="#projects">PROJECTS</a>
-      <a href="#leadership">LEADERSHIP</a>
-      <a href="#education">EDUCATION</a>
+      <a href="about.html">ABOUT</a>
+      <a href="projects.html">PROJECTS</a>
+      <a href="leadership.html">LEADERSHIP</a>
+      <a href="education.html">EDUCATION</a>
       <a href="#contact">CONTACT</a>
     </div>
   </div>
 </nav>
 
-<!-- ============ HERO (rendered from SITE.hero) ============ -->
 <div id="top" class="wrap" style="padding-top:72px;padding-bottom:56px">
   <div style="display:grid;grid-template-columns:minmax(0,1.3fr) minmax(220px,1fr);gap:40px;align-items:center">
     <div style="display:flex;flex-direction:column;gap:24px">
@@ -92,7 +31,7 @@
       <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:4px">
         <a id="hero-cv" class="mono btn-solid" href="#">DOWNLOAD CV</a>
         <a id="hero-linkedin" class="mono btn-outline" href="#" target="_blank" rel="noopener">LINKEDIN</a>
-        <a class="mono btn-outline" href="#projects">VIEW PROJECTS</a>
+        <a class="mono btn-outline" href="projects.html">VIEW PROJECTS</a>
       </div>
     </div>
     <div class="photo-frame" style="aspect-ratio:3/4">
@@ -104,62 +43,6 @@
   <div class="stats" style="margin-top:40px" id="hero-stats"></div>
 </div>
 
-<!-- ============ ABOUT (rendered from SITE.about) ============ -->
-<section id="about">
-  <div class="wrap">
-    <div class="mono label">ABOUT</div>
-    <div style="display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,1.6fr);gap:40px;align-items:start">
-      <div class="photo-frame" style="aspect-ratio:1/1">
-        <img id="about-photo" src="" alt="About photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
-        <div class="photo-placeholder mono">[ ADD PHOTO:<br>images/about.jpg ]</div>
-      </div>
-      <p style="margin:0;font-size:16px;line-height:1.75;color:#C7C7CA" id="about-text"></p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PROJECTS (rendered from PROJECTS array) ============ -->
-<section id="projects">
-  <div class="wrap">
-    <div class="mono label">PROJECTS</div>
-    <h2 style="font-size:28px;font-weight:800;margin-bottom:28px">Click a project for the full writeup</h2>
-    <div class="grid-cards" id="projects-grid"></div>
-  </div>
-</section>
-
-<!-- ============ LEADERSHIP (static — edit text directly) ============ -->
-<section id="leadership">
-  <div class="wrap">
-    <div class="mono label">LEADERSHIP</div>
-    <h2 style="font-size:28px;font-weight:800;margin-bottom:20px">CTO, ULAS HiPR (UL Aeronautical Society — High Power Rocketry)</h2>
-    <div class="card">
-      <p style="margin:0;font-size:15px;line-height:1.7;color:#C7C7CA">Founded the society's propulsion department and now serve as CTO, setting technical direction and managing risk across all of the society's concurrent engineering programmes — a 130+ member organisation running multiple simultaneous rocketry projects, from a 2&nbsp;kN flight-proven liquid engine to a 40-person, 9&nbsp;km liquid rocket programme.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ EDUCATION (static — edit text directly) ============ -->
-<section id="education">
-  <div class="wrap">
-    <div class="mono label">EDUCATION &amp; SERVICE</div>
-    <h2 style="font-size:28px;font-weight:800;margin-bottom:28px">Background</h2>
-    <div class="grid-cards">
-      <div class="card-sm">
-        <h4 style="font-size:16px;margin-bottom:6px">M.Eng Aeronautical Engineering</h4>
-        <div style="font-size:14px;color:var(--muted)">University of Limerick · 3.61/4.00 QCA · Expected 06/2027</div>
-      </div>
-      <div class="card-sm">
-        <h4 style="font-size:16px;margin-bottom:6px">Exchange Semester</h4>
-        <div style="font-size:14px;color:var(--muted)">Embry-Riddle Aeronautical University, Daytona Beach · 4.0/4.0 GPA · Spring 2025</div>
-      </div>
-      <div class="card-sm">
-        <h4 style="font-size:16px;margin-bottom:6px">Reserve Defence Forces</h4>
-        <div style="font-size:14px;color:var(--muted)">2-Star Private, 2 Brigade Artillery Regiment, Custume Barracks, Athlone</div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <footer id="contact" style="border-top:1px solid var(--border);padding:40px 0;margin-top:24px">
   <div class="wrap" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
     <div style="font-size:13px;color:var(--muted-2)">James O'Brien · <a id="footer-email" href="#"></a></div>
@@ -167,205 +50,11 @@
   </div>
 </footer>
 
-<!-- ============ MODAL (shared, filled by JS on click) ============ -->
-<div class="modal-overlay" id="modal-overlay">
-  <div class="modal">
-    <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
-    <div class="proj-tag mono" id="modal-tag"></div>
-    <h3 style="font-size:24px;margin-top:8px" id="modal-title"></h3>
-    <div style="font-size:14px;color:var(--muted);margin-top:4px" id="modal-role"></div>
-    <div class="proj-thumb" style="margin-top:18px" id="modal-thumb-wrap">
-      <img id="modal-thumb" src="" alt="" onerror="this.closest('#modal-thumb-wrap').style.display='none'">
-    </div>
-    <p style="margin:0;font-size:15px;line-height:1.7;color:#C7C7CA;white-space:pre-line" id="modal-detail"></p>
-    <div class="spec" id="modal-specs"></div>
-  </div>
-</div>
-
+<script src="site-data.js"></script>
+<script src="common.js"></script>
 <script>
-/* =====================================================================
-   EVERYTHING BELOW IS THE CONTENT LAYER.
-   Edit SITE and PROJECTS to update the whole page — no HTML/CSS needed.
-   Image paths are relative: put files in an "images/" folder next to
-   this index.html. Until a real image exists at that path, the page
-   shows a labelled placeholder automatically.
-   ===================================================================== */
-
-const SITE = {
-  hero: {
-    tagline: "AERONAUTICAL ENGINEER — LIQUID ROCKET PROPULSION",
-    name: "James O'Brien",
-    intro: "Final-year M.Eng Aeronautical Engineering student (University of Limerick) and project lead on Ireland's first additively manufactured liquid bi-propellant rocket engine. Currently leading propulsion development for a 40+ person, 9 km liquid rocket programme, with direct engineering experience in space-systems testing at the German Aerospace Center (DLR).",
-    photo: "images/hero.jpg",
-    cvFile: "James-OBrien-CV.pdf",
-    linkedin: "https://www.linkedin.com/in/REPLACE-ME",
-    email: "obrienjamesmoate@gmail.com",
-    stats: [
-      { value: "2kN", label: "Engine fired — Race2Space 2026" },
-      { value: "2nd + Best Newcomer", label: "Race2Space 2026 result" },
-      { value: "130+", label: "Members led as CTO, ULAS HiPR" },
-      { value: "DLR", label: "GRACE-C satellite mission, Bremen" }
-    ]
-  },
-  about: {
-    photo: "images/about.jpg",
-    text: "I got into aerospace after a parent-gifted intro flight in a Cessna 172 — I wanted to be a commercial pilot until I saw what flight school cost, so I went into aeronautical engineering instead. That turned into a path through rocket propulsion: I founded the propulsion department at ULAS HiPR, the rocketry division of my university's aeronautical society, and now serve as its CTO, leading a 130+ member team. I split my time between leading Lúin of Celtchar — Ireland's first additively manufactured liquid rocket engine — and EuRoC 2027, a 40-person programme building a 9 km liquid rocket. Alongside that I spent a placement at the German Aerospace Center (DLR) building and testing laser infrastructure for the GRACE-C satellite mission, and I serve in the Irish Reserve Defence Forces."
-  }
-};
-
-const PROJECTS = [
-  {
-    tag: "Race2Space 2026 — UK Space Agency / Lockheed Martin",
-    title: "Lúin of Celtchar",
-    role: "Project Lead & Propulsion Lead",
-    thumb: "images/projects/luin.jpg",
-    summary: "Ireland's first additively manufactured liquid bi-propellant rocket engine, fired at 2 kN.",
-    detail: "Led an 8-person team through the full design-build-test cycle of Ireland's first additively manufactured liquid bi-propellant (N2O/IPA) rocket engine, printed in AlSi10Mg. Owned injector sizing, feed system design, and structural analysis of the 3D-printed chamber flange (FEA factor of safety ~3.9), then took the engine to a live test firing and competition entry.\n\nThe engine placed 2nd overall and won Best Newcomer at Race2Space 2026.",
-    specs: [["Propellants", "N2O / IPA"], ["Thrust", "2 kN"], ["Manufacturing", "SLM — Ireland's first"], ["Result", "2nd Overall · Best Newcomer"]]
-  },
-  {
-    tag: "European Rocketry Challenge 2027",
-    title: "EuRoC 2027 — 9 km Liquid Rocket",
-    role: "Project Lead, Propulsion",
-    thumb: "images/projects/euroc.jpg",
-    summary: "Leading propulsion for a 40+ person programme building a 9 km-altitude liquid rocket.",
-    detail: "Leading propulsion engineering within a 40+ person, 9-sub-team programme building a liquid rocket targeting 9 km altitude. Directly responsible for feed system design, N2O/IPA injector sizing, and the thermal/cooling analysis of a 5 kN regeneratively-cooled chamber.",
-    specs: [["Target altitude", "9 km"], ["Engine", "5 kN, regen-cooled"], ["Propellants", "N2O / IPA"], ["Team size", "40+ across 9 sub-teams"]]
-  },
-  {
-    tag: "German Aerospace Center (DLR), Bremen",
-    title: "GRACE-C Satellite Mission",
-    role: "Engineering Intern, Institute of Quantum Technologies · Jun 2024 – Jan 2025",
-    thumb: "images/projects/dlr.jpg",
-    summary: "Built and tested laser ground support equipment for a DLR/NASA climate satellite mission.",
-    detail: "Part of the Optical Ground Support Equipment (OGSE) team delivering and testing laser infrastructure for the GRACE-C climate mission, including vacuum-compatible hardware and ISO 7 cleanroom testing.\n\nDesigned, built and tested Electronic Ground Support Equipment (EGSE) for a 4-axis vacuum-compatible laser mount, with LabVIEW-driven temperature control and picomotor/PSU control integration. Assisted the conceptual design of a Frequency Shifting Unit (acousto-optic modulators, amplifiers, signal generators), and re-designed a thermal control box for the NGGM mission with a self-tuning PID control loop across multiple sensors and panel heaters.\n\nBuilt an automated LabVIEW/MATLAB method for measuring 2D laser power distribution, and personally delivered hardware for third-party testing at SpaceTech GmbH.",
-    specs: [["Mission", "GRACE-C (DLR / NASA)"], ["Environment", "ISO 7 cleanroom, vacuum hardware"], ["Tools", "LabVIEW, MATLAB"]]
-  },
-  {
-    tag: "Feed Systems",
-    title: "Ireland's First Liquid Engine — Feed Systems",
-    role: "Feed Systems Lead",
-    thumb: "images/projects/feedsystem.jpg",
-    summary: "Led propellant tank pressurisation, cold-flow testing, and injector design for the feed system.",
-    detail: "Led the feed systems team: propellant tank pressurisation architecture (regulated and blowdown options), cold-flow test methodology for back-calculating discharge coefficients, and cavitating injector/venturi design for N2O service.",
-    specs: [["Propellants", "N2O / IPA"], ["Max tank pressure", "100 bar"], ["N2 supply", "300 bar"]]
-  },
-  {
-    tag: "IREC, Spaceport America",
-    title: "10 kN Solid Rocket Motor",
-    role: "Contributor",
-    thumb: "images/projects/solid-motor.jpg",
-    summary: "Contributed to a 10 kN solid motor fielded at IREC in Texas.",
-    detail: "Contributed to the development of a 10 kN solid rocket motor fielded at the Intercollegiate Rocket Engineering Competition (IREC), Spaceport America, Texas.",
-    specs: [["Thrust", "10 kN"], ["Competition", "IREC"], ["Location", "Spaceport America, TX"]]
-  },
-  {
-    tag: "Personal Project",
-    title: "Level 1 High-Power Rocketry Certification",
-    role: "Solo build",
-    thumb: "images/projects/l1-cert.jpg",
-    summary: "Amateur rocket with a custom ESP32 flight computer, simulated in OpenRocket.",
-    detail: "Designed and simulated an amateur high-power rocket in OpenRocket, covering motor selection, ejection delay optimisation, and fin sizing vs. nose ballast for stability margin. Built a companion ESP32-based flight computer (MicroPython, MPU-6050 IMU) logging flight data to CSV.",
-    specs: [["Simulation", "OpenRocket"], ["Flight computer", "ESP32 + MPU-6050"]]
-  },
-  {
-    tag: "Masters Research",
-    title: "AlSi10Mg at Elevated Temperature",
-    role: "Self-proposed thesis",
-    thumb: "images/projects/thesis.jpg",
-    summary: "Investigating high-temperature mechanical properties of additively manufactured AlSi10Mg.",
-    detail: "Self-proposed masters thesis investigating the mechanical properties of additively manufactured AlSi10Mg at elevated temperatures, via tensile testing of dogbone samples printed in vertical, horizontal, and 45-degree build orientations. Motivated by a near-absence of published high-temperature data for the alloy, found while designing a rocket combustor — aiming to publish as a reference for the amateur liquid propulsion community.",
-    specs: [["Material", "LPBF AlSi10Mg"], ["Test type", "Tensile, multiple build orientations"]]
-  }
-];
-
-/* ===================== Rendering (no edits needed below) ===================== */
-
-function el(html) {
-  const t = document.createElement('template');
-  t.innerHTML = html.trim();
-  return t.content.firstElementChild;
-}
-
-function renderHero() {
-  document.getElementById('hero-tagline').textContent = SITE.hero.tagline;
-  document.getElementById('hero-name').textContent = SITE.hero.name;
-  document.getElementById('hero-intro').textContent = SITE.hero.intro;
-  document.getElementById('hero-photo').src = SITE.hero.photo;
-  document.getElementById('hero-cv').href = SITE.hero.cvFile;
-  document.getElementById('hero-linkedin').href = SITE.hero.linkedin;
-  const emailHref = 'mailto:' + SITE.hero.email;
-  document.getElementById('footer-email').href = emailHref;
-  document.getElementById('footer-email').textContent = SITE.hero.email;
-
-  const statsWrap = document.getElementById('hero-stats');
-  SITE.hero.stats.forEach(s => {
-    statsWrap.appendChild(el(`
-      <div class="stat">
-        <div class="stat-num">${s.value}</div>
-        <div class="stat-label">${s.label}</div>
-      </div>
-    `));
-  });
-}
-
-function renderAbout() {
-  document.getElementById('about-photo').src = SITE.about.photo;
-  document.getElementById('about-text').textContent = SITE.about.text;
-}
-
-function renderProjects() {
-  const grid = document.getElementById('projects-grid');
-  PROJECTS.forEach((p, i) => {
-    const card = el(`
-      <div class="card-sm proj-card" data-index="${i}">
-        <div class="proj-thumb"><img src="${p.thumb}" alt="${p.title}" onerror="this.parentElement.style.display='none'"></div>
-        <div class="proj-tag mono">${p.tag}</div>
-        <h4 style="font-size:16px;margin-top:6px;margin-bottom:8px">${p.title}</h4>
-        <p style="margin:0;font-size:14px;line-height:1.55;color:var(--muted)">${p.summary}</p>
-      </div>
-    `);
-    card.addEventListener('click', () => openModal(i));
-    grid.appendChild(card);
-  });
-}
-
-function openModal(i) {
-  const p = PROJECTS[i];
-  document.getElementById('modal-tag').textContent = p.tag;
-  document.getElementById('modal-title').textContent = p.title;
-  document.getElementById('modal-role').textContent = p.role;
-  document.getElementById('modal-detail').textContent = p.detail;
-  const thumb = document.getElementById('modal-thumb');
-  const thumbWrap = document.getElementById('modal-thumb-wrap');
-  thumbWrap.style.display = '';
-  thumb.src = p.thumb;
-
-  const specsWrap = document.getElementById('modal-specs');
-  specsWrap.innerHTML = '';
-  p.specs.forEach(([k, v]) => {
-    specsWrap.appendChild(el(`<div class="k">${k}</div>`));
-    specsWrap.appendChild(el(`<div>${v}</div>`));
-  });
-
-  document.getElementById('modal-overlay').classList.add('open');
-}
-
-function closeModal() {
-  document.getElementById('modal-overlay').classList.remove('open');
-}
-
-document.getElementById('modal-close').addEventListener('click', closeModal);
-document.getElementById('modal-overlay').addEventListener('click', (e) => {
-  if (e.target.id === 'modal-overlay') closeModal();
-});
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') closeModal();
-});
-
-renderHero();
-renderAbout();
-renderProjects();
+  renderHero();
+  renderFooterEmail();
 </script>
 </body>
 </html>
