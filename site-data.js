@@ -20,7 +20,7 @@ const SITE = {
     intro: "Final-year M.Eng Aeronautical Engineering student (University of Limerick) and project lead on Ireland's first additively manufactured liquid bi-propellant rocket engine. Currently leading propulsion development for a 40+ person, 9 km liquid rocket programme, with direct engineering experience in space-systems testing at the German Aerospace Center (DLR).",
     photo: "images/hero.jpg",
     cvFile: "James-OBrien-CV.pdf",
-    linkedin: "https://www.linkedin.com/in/REPLACE-ME",
+    linkedin: "https://www.linkedin.com/in/james-obrien-88190a272/",
     email: "obrienjamesmoate@gmail.com",
     stats: [
       { value: "2kN", label: "Engine fired — Race2Space 2026" },
