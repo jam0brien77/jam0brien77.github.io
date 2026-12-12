@@ -34,7 +34,7 @@ const SITE = {
     ]
   },
   about: {
-    photo: "images/about.jpg",
+    photo: "images/hero/2.jpg",
     text: "I got into aerospace after a parent-gifted intro flight in a Cessna 172 — I wanted to be a commercial pilot until I saw what flight school cost, so I went into aeronautical engineering instead. That turned into a path through rocket propulsion: I founded the propulsion department at ULAS HiPR, the rocketry division of my university's aeronautical society, and now serve as its CTO, leading a 130+ member team. I split my time between leading Lúin of Celtchar — Ireland's first additively manufactured liquid rocket engine — and EuRoC 2027, a 40-person programme building a 9 km liquid rocket. Alongside that I spent a placement at the German Aerospace Center (DLR) building and testing laser infrastructure for the GRACE-C satellite mission, and I serve in the Irish Reserve Defence Forces."
   }
 };

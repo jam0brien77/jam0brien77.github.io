@@ -83,7 +83,10 @@ function renderHeroPhotos() {
 
 function renderAbout() {
   if (!document.getElementById('about-text')) return;
-  document.getElementById('about-photo').src = SITE.about.photo;
+  const aboutImg = document.getElementById('about-photo');
+  aboutImg.style.display = '';
+  if (aboutImg.nextElementSibling) aboutImg.nextElementSibling.style.display = '';
+  aboutImg.src = SITE.about.photo;
   document.getElementById('about-text').textContent = SITE.about.text;
 }
 
