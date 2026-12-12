@@ -87,6 +87,15 @@ function renderAbout() {
   document.getElementById('about-text').textContent = SITE.about.text;
 }
 
+/* Flat list of completed modules, rendered as small tags. */
+function renderModules() {
+  const wrap = document.getElementById('modules-chips');
+  if (!wrap) return;
+  MODULES.forEach(m => {
+    wrap.appendChild(el(`<div class="chip">${m}</div>`));
+  });
+}
+
 /* Projects grid — each card links to its own dedicated page. */
 function renderProjects() {
   const grid = document.getElementById('projects-grid');

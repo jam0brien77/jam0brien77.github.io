@@ -69,4 +69,7 @@ h1,h2,h3,h4{margin:0}
 .report-placeholder{border:1px dashed var(--border);border-radius:8px;background:#0E0E10;padding:48px 24px;text-align:center;color:var(--muted-2);font-size:13px;letter-spacing:0.02em}
 .report-download{margin-top:14px;font-size:13px}
 
+.chip-row{display:flex;flex-wrap:wrap;gap:10px 10px}
+.chip{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--muted);border:1px solid var(--border);border-radius:4px;padding:7px 12px;background:#0E0E10}
+
 @media (max-width:700px){ section{padding:40px 0} }
