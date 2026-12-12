@@ -88,6 +88,13 @@ function renderAbout() {
 }
 
 /* Flat list of completed modules, rendered as small tags. */
+function renderAboutLinks() {
+  const set = (id, url) => { const a = document.getElementById(id); if (a) a.href = url; };
+  set('links-cv', SITE.hero.cvFile);
+  set('links-linkedin', SITE.hero.linkedin);
+  set('links-github', SITE.hero.github);
+}
+
 function renderModules() {
   const wrap = document.getElementById('modules-chips');
   if (!wrap) return;

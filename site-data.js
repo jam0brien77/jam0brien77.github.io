@@ -24,6 +24,7 @@ const SITE = {
     photos: ["images/hero/1.jpg", "images/hero/2.jpg", "images/hero/3.jpg"],
     cvFile: "James-OBrien-CV.pdf",
     linkedin: "https://www.linkedin.com/in/james-obrien-88190a272/",
+    github: "https://github.com/jam0brien77",
     email: "obrienjamesmoate@gmail.com",
     stats: [
       { value: "2kN", label: "Engine fired — Race2Space 2026" },
