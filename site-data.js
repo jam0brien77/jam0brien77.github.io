@@ -64,16 +64,28 @@ const PROJECTS = [
     specs: [["Target altitude", "9 km"], ["Engine", "5 kN, regen-cooled"], ["Propellants", "N2O / IPA"], ["Team size", "40+ across 9 sub-teams"]]
   },
   {
-    id: "dlr",
-    tag: "German Aerospace Center (DLR), Bremen",
-    title: "GRACE-C Satellite Mission",
-    role: "Engineering Intern, Institute of Quantum Technologies · Jun 2024 – Jan 2025",
-    thumb: "images/projects/dlr/1.jpg",
+    id: "dbf",
+    tag: "Design, Build, Fly — University of Limerick",
+    title: "Blended Wing Body Heavy-Lift UAV",
+    role: "Weight, CG & Flight Stability",
+    thumb: "images/projects/dbf/1.jpg",
     galleryCount: 3,
-    report: "reports/dlr.pdf",
-    summary: "Built and tested laser ground support equipment for a DLR/NASA climate satellite mission.",
-    detail: "Part of the Optical Ground Support Equipment (OGSE) team delivering and testing laser infrastructure for the GRACE-C climate mission, including vacuum-compatible hardware and ISO 7 cleanroom testing.\n\nDesigned, built and tested Electronic Ground Support Equipment (EGSE) for a 4-axis vacuum-compatible laser mount, with LabVIEW-driven temperature control and picomotor/PSU control integration. Assisted the conceptual design of a Frequency Shifting Unit (acousto-optic modulators, amplifiers, signal generators), and re-designed a thermal control box for the NGGM mission with a self-tuning PID control loop across multiple sensors and panel heaters.\n\nBuilt an automated LabVIEW/MATLAB method for measuring 2D laser power distribution, and personally delivered hardware for third-party testing at SpaceTech GmbH.",
-    specs: [["Mission", "GRACE-C (DLR / NASA)"], ["Environment", "ISO 7 cleanroom, vacuum hardware"], ["Tools", "LabVIEW, MATLAB"]]
+    report: "reports/dbf.pdf",
+    summary: "An 8 kg fully composite heavy-lift UAV with an unconventional blended-wing-body layout, flown twice.",
+    detail: "Part of a team that designed and built a fully composite, heavy-lift UAV with an unconventional blended-wing-body configuration, built to complete a set of specified missions. The 8 kg airframe completed 2 successful flights.\n\nMy role covered weight and CG management and flight stability. I built a 1/3-scale wind tunnel model of the airframe and tested it in UL's wind tunnel to extract aerodynamic coefficients experimentally, then compared these against a CFD model to validate the aircraft's stability characteristics.",
+    specs: [["Airframe", "Fully composite"], ["Configuration", "Blended wing body"], ["Weight", "8 kg"], ["Flights", "2 successful"], ["Validation", "1/3-scale wind tunnel vs. CFD"]]
+  },
+  {
+    id: "truss",
+    tag: "Aerospace Structures — University of Limerick",
+    title: "Ultra-Lightweight Carbon Fibre Truss Structure",
+    role: "Structural Design & Testing",
+    thumb: "images/projects/truss/1.jpg",
+    galleryCount: 3,
+    report: "reports/truss.pdf",
+    summary: "A 200 g, 40 cm carbon-fibre-rod truss built to carry maximum load — held 10.7 kN (~1.2 ton) before failure.",
+    detail: "Designed and built an ultra-lightweight truss structure from carbon fibre rods and 3D-printed ABS nodes, under a strict 200 g mass budget and 40 cm length constraint, with the objective of carrying as much axial load as possible before failure.\n\nThe final design held 10.7 kN (~1.2 ton) before failing — over 5,400 times the structure's own weight.",
+    specs: [["Material", "Carbon fibre rods + 3D-printed ABS nodes"], ["Structure mass", "200 g"], ["Length", "40 cm"], ["Max load", "10.7 kN (~1.2 ton)"]]
   },
   {
     id: "feedsystem",
