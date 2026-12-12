@@ -19,9 +19,9 @@ function renderHero() {
   document.getElementById('hero-tagline').textContent = SITE.hero.tagline;
   document.getElementById('hero-name').textContent = SITE.hero.name;
   document.getElementById('hero-intro').textContent = SITE.hero.intro;
-  document.getElementById('hero-photo').src = SITE.hero.photo;
   document.getElementById('hero-cv').href = SITE.hero.cvFile;
   document.getElementById('hero-linkedin').href = SITE.hero.linkedin;
+  renderHeroPhotos();
 
   const statsWrap = document.getElementById('hero-stats');
   SITE.hero.stats.forEach(s => {
@@ -32,6 +32,53 @@ function renderHero() {
       </div>
     `));
   });
+}
+
+/* Builds a stack of hero photos inside #hero-photo-frame and crossfades
+   between them on a timer. Images that fail to load (not uploaded yet)
+   quietly drop out of the rotation; if every one fails, the frame's
+   existing placeholder is shown instead — same "nothing looks broken
+   while filling it in" behaviour as the project galleries. */
+function renderHeroPhotos() {
+  const frame = document.getElementById('hero-photo-frame');
+  if (!frame) return;
+  const placeholder = frame.querySelector('.photo-placeholder');
+  const sources = SITE.hero.photos || [];
+
+  const slots = sources.map((src, i) => {
+    const img = document.createElement('img');
+    img.className = 'crossfade-img' + (i === 0 ? ' active' : '');
+    img.alt = SITE.hero.name + ' — photo ' + (i + 1);
+    frame.insertBefore(img, placeholder);
+    return img;
+  });
+
+  let failed = 0;
+  slots.forEach((img, i) => {
+    img.onerror = () => {
+      img.remove();
+      slots[i] = null;
+      failed++;
+      if (failed === slots.length && placeholder) placeholder.style.display = 'flex';
+    };
+    img.src = sources[i];
+  });
+
+  if (slots.length <= 1) return;
+
+  let current = 0;
+  setInterval(() => {
+    const live = slots.filter(Boolean);
+    if (live.length < 2) return;
+    let next = current;
+    for (let step = 0; step < slots.length; step++) {
+      next = (next + 1) % slots.length;
+      if (slots[next]) break;
+    }
+    if (slots[current]) slots[current].classList.remove('active');
+    slots[next].classList.add('active');
+    current = next;
+  }, 4000);
 }
 
 function renderAbout() {

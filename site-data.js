@@ -18,7 +18,10 @@ const SITE = {
     tagline: "AERONAUTICAL ENGINEER — LIQUID ROCKET PROPULSION",
     name: "James O'Brien",
     intro: "Final-year M.Eng Aeronautical Engineering student (University of Limerick) and project lead on Ireland's first additively manufactured liquid bi-propellant rocket engine. Currently leading propulsion development for a 40+ person, 9 km liquid rocket programme, with direct engineering experience in space-systems testing at the German Aerospace Center (DLR).",
-    photo: "images/hero.jpg",
+    /* Hero portrait rotation — crossfades through these in order, looping.
+       Add 1 to N photos at images/hero/1.jpg, 2.jpg, ... A single entry
+       just displays as a static photo (no crossfade). */
+    photos: ["images/hero/1.jpg", "images/hero/2.jpg", "images/hero/3.jpg"],
     cvFile: "James-OBrien-CV.pdf",
     linkedin: "https://www.linkedin.com/in/james-obrien-88190a272/",
     email: "obrienjamesmoate@gmail.com",
