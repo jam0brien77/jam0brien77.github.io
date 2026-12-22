@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>James O'Brien — Engineering Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=15">
+</head>
+<body>
+
+<nav>
+  <div class="inner wrap">
+    <a href="index.html" class="mono" style="font-size:15px;font-weight:600;letter-spacing:0.04em;color:var(--text)">J. O'BRIEN</a>
+    <div class="links mono">
+      <a href="index.html">ABOUT</a>
+      <a href="projects.html">PROJECTS</a>
+      <a href="leadership.html">LEADERSHIP</a>
+      <a href="education.html">EDUCATION</a>
+      <a href="#contact">CONTACT</a>
+    </div>
+  </div>
+</nav>
+
+<div id="top" class="wrap" style="padding-top:72px;padding-bottom:56px">
+  <div style="display:grid;grid-template-columns:minmax(0,1.3fr) minmax(220px,1fr);gap:40px;align-items:center">
+    <div style="display:flex;flex-direction:column;gap:24px">
+      <div class="mono label" id="hero-tagline"></div>
+      <h1 style="font-size:clamp(32px,5vw,52px);line-height:1.08;font-weight:800" id="hero-name"></h1>
+      <p style="margin:0;max-width:640px;font-size:16px;line-height:1.65;color:#C7C7CA" id="hero-intro"></p>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:4px">
+        <a id="hero-cv" class="mono btn-solid" href="#">DOWNLOAD CV</a>
+        <a id="hero-linkedin" class="mono btn-outline" href="#" target="_blank" rel="noopener">LINKEDIN</a>
+        <a class="mono btn-outline" href="projects.html">VIEW PROJECTS</a>
+      </div>
+    </div>
+    <div class="photo-frame" style="aspect-ratio:3/4" id="hero-photo-frame">
+      <div class="photo-placeholder mono">[ ADD PHOTOS:<br>images/hero/1.jpg, 2.jpg, 3.jpg ]</div>
+    </div>
+  </div>
+
+  <div class="stats" style="margin-top:40px" id="hero-stats"></div>
+</div>
+
+<footer id="contact" style="border-top:1px solid var(--border);padding:40px 0;margin-top:24px">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+    <div style="font-size:13px;color:var(--muted-2)">James O'Brien · <a id="footer-email" href="#"></a></div>
+    <div class="mono" style="font-size:12px;color:var(--muted-2)">Portfolio updated as projects progress.</div>
+  </div>
+</footer>
+
+<script src="site-data.js?v=29"></script>
+<script src="common.js?v=14"></script>
+<script>
+  renderHero();
+  renderFooterEmail();
+</script>
+</body>
+</html>
