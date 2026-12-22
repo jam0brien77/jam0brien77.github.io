@@ -7,8 +7,8 @@
    shows a labelled placeholder automatically — nothing ever looks
    broken while you're filling it in.
 
-   REPORTS: each project's "report" path (a PDF) is checked at page
-   load. If the file doesn't exist yet, a placeholder box shows instead
+   REPORTS: optional. Projects with no "report" line show no report
+   section. Where one is set, the PDF path is checked at page load. If the file doesn't exist yet, a placeholder box shows instead
    of a broken embed — just drop the PDF at that path later and it
    appears automatically, no code changes needed.
    ===================================================================== */
@@ -61,7 +61,6 @@ const PROJECTS = [
     galleryCount: 4,
     wideCount: 2, /* first 2 gallery images show as full-width strips */
     tallShots: [3], /* these gallery images show uncropped at full height */
-    report: "reports/euroc.pdf",
     summary: "Leading propulsion for a 40+ person programme building a 9 km-altitude liquid rocket.",
     detail: "Leading propulsion engineering within a 40+ person, 9-sub-team programme building a liquid rocket targeting 9 km altitude. Directly responsible for feed system design, N2O/IPA injector sizing, and the thermal/cooling analysis of a 5 kN regeneratively-cooled chamber.",
     specs: [["Target altitude", "9 km"], ["Engine", "5 kN, regen-cooled"], ["Propellants", "N2O / IPA"], ["Team size", "40+ across 9 sub-teams"]]
@@ -73,7 +72,6 @@ const PROJECTS = [
     role: "Weight, CG & Flight Stability",
     thumb: "images/projects/dbf/1.jpg",
     galleryCount: 3,
-    report: "reports/dbf.pdf",
     summary: "An 8 kg fully composite heavy-lift UAV with an unconventional blended-wing-body layout, flown twice.",
     detail: "Part of a team that designed and built a fully composite, heavy-lift UAV with an unconventional blended-wing-body configuration, built to complete a set of specified missions. The 8 kg airframe completed 2 successful flights.\n\nMy role covered weight and CG management and flight stability. I built a 1/3-scale wind tunnel model of the airframe and tested it in UL's wind tunnel to extract aerodynamic coefficients experimentally, then compared these against a CFD model to validate the aircraft's stability characteristics.",
     specs: [["Airframe", "Fully composite"], ["Configuration", "Blended wing body"], ["Weight", "8 kg"], ["Flights", "2 successful"], ["Validation", "1/3-scale wind tunnel vs. CFD"]]
@@ -87,7 +85,6 @@ const PROJECTS = [
     galleryCount: 3,
     tallShots: [1, 2],
     doubleShots: [3], /* uncropped, two columns wide on larger screens */
-    report: "reports/truss.pdf",
     summary: "A 200 g, 40 cm carbon-fibre-rod truss built to carry maximum load — held 10.7 kN (~1.2 ton) before failure.",
     detail: "Designed and built an ultra-lightweight truss structure from carbon fibre rods and 3D-printed ABS nodes, under a strict 200 g mass budget and 40 cm length constraint, with the objective of carrying as much axial load as possible before failure.\n\nThe final design held 10.7 kN (~1.2 ton) before failing — over 5,400 times the structure's own weight.",
     specs: [["Material", "Carbon fibre rods + 3D-printed ABS nodes"], ["Structure mass", "200 g"], ["Length", "40 cm"], ["Max load", "10.7 kN (~1.2 ton)"]]
@@ -99,7 +96,6 @@ const PROJECTS = [
     role: "Feed Systems Lead",
     thumb: "images/projects/feedsystem/thumb.jpg",
     galleryCount: 3,
-    report: "reports/feedsystem.pdf",
     summary: "Led propellant tank pressurisation, cold-flow testing, and injector design for the feed system.",
     detail: "Led the feed systems team: propellant tank pressurisation architecture (regulated and blowdown options), cold-flow test methodology for back-calculating discharge coefficients, and cavitating injector/venturi design for N2O service.",
     specs: [["Propellants", "N2O / IPA"], ["Max tank pressure", "100 bar"], ["N2 supply", "300 bar"]]
@@ -113,7 +109,6 @@ const PROJECTS = [
     galleryCount: 3,
     wideCount: 1,
     doubleShots: [2],
-    report: "reports/solid-motor.pdf",
     summary: "Mechanical design of a 10 kN solid rocket motor, due to fly at IREC 2027 in Texas.",
     detail: "Designed the mechanical parts of a 10 kN solid rocket motor, due to fly at the International Rocket Engineering Competition (IREC) in Midland, Texas, in June 2027.\n\nMy work covers casing wall thickness, bolt sizing and bolted-joint failure modes, and O-ring selection.",
     specs: [["Thrust", "10 kN"], ["My scope", "Casing, bolted joints, O-ring seals"], ["Competition", "IREC 2027"], ["Location", "Midland, Texas"], ["Status", "In development"]]
@@ -125,7 +120,6 @@ const PROJECTS = [
     role: "Solo build",
     thumb: "images/projects/l1-cert/1.jpg",
     galleryCount: 3,
-    report: "reports/l1-cert.pdf",
     summary: "Amateur rocket with a custom ESP32 flight computer, simulated in OpenRocket.",
     detail: "Designed and simulated an amateur high-power rocket in OpenRocket, covering motor selection, ejection delay optimisation, and fin sizing vs. nose ballast for stability margin. Built a companion ESP32-based flight computer (MicroPython, MPU-6050 IMU) logging flight data to CSV.",
     specs: [["Simulation", "OpenRocket"], ["Flight computer", "ESP32 + MPU-6050"]]

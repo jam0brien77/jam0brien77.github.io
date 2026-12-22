@@ -176,7 +176,11 @@ function renderProjectPage() {
    viewer if so, otherwise shows a placeholder naming the expected path. */
 async function renderProjectReport(p) {
   const wrap = document.getElementById('proj-report');
-  if (!wrap || !p.report) return;
+  if (!wrap) return;
+  if (!p.report) {
+    wrap.closest('.report-section').remove();
+    return;
+  }
 
   let exists = false;
   try {
