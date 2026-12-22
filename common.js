@@ -43,7 +43,7 @@ function renderHeroPhotos() {
   crossfadePhotos('hero-photo-frame', SITE.hero.photos);
 }
 
-function crossfadePhotos(frameId, photos) {
+function crossfadePhotos(frameId, photos, intervalMs = 4000) {
   const frame = document.getElementById(frameId);
   if (!frame) return;
   const placeholder = frame.querySelector('.photo-placeholder');
@@ -82,12 +82,12 @@ function crossfadePhotos(frameId, photos) {
     if (slots[current]) slots[current].classList.remove('active');
     slots[next].classList.add('active');
     current = next;
-  }, 4000);
+  }, intervalMs);
 }
 
 function renderAbout() {
   if (!document.getElementById('about-text')) return;
-  crossfadePhotos('about-photo-frame', SITE.about.photos);
+  crossfadePhotos('about-photo-frame', SITE.about.photos, 6000);
   document.getElementById('about-text').textContent = SITE.about.text;
   document.getElementById('about-more-title').textContent = SITE.about.moreTitle;
   document.getElementById('about-more-text').textContent = SITE.about.moreText;
