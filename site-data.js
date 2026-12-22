@@ -91,9 +91,9 @@ const PROJECTS = [
   {
     id: "feedsystem",
     tag: "Feed Systems",
-    title: "Ireland's First Liquid Engine — Feed Systems",
+    title: "Liquid Engine Test Stand",
     role: "Feed Systems Lead",
-    thumb: "images/projects/feedsystem/1.jpg",
+    thumb: "images/projects/feedsystem/thumb.jpg",
     galleryCount: 3,
     report: "reports/feedsystem.pdf",
     summary: "Led propellant tank pressurisation, cold-flow testing, and injector design for the feed system.",
