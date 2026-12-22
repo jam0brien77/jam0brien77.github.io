@@ -64,6 +64,7 @@ h1,h2,h3,h4{margin:0}
 .gallery-shot.wide{grid-column:1/-1;aspect-ratio:25/3}
 .gallery-shot.tall{aspect-ratio:auto}
 .gallery-shot.tall img{height:auto}
+@media (min-width:760px){.gallery-shot.double{grid-column:span 2}}
 .gallery-shot .photo-placeholder{display:flex}
 .gallery-shot.tall .photo-placeholder{display:none}
 .gallery-shot img[style*="display: none"] + .photo-placeholder{display:flex}
