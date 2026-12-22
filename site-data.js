@@ -63,6 +63,7 @@ const PROJECTS = [
     galleryCount: 4,
     wideCount: 2, /* first 2 gallery images show as full-width strips */
     tallShots: [3], /* these gallery images show uncropped at full height */
+    doubleShots: [4],
     summary: "Leading propulsion for a 40+ person programme building a 9 km-altitude liquid rocket.",
     detail: "Leading propulsion engineering within a 40+ person, 9-sub-team programme building a liquid rocket targeting 9 km altitude. Directly responsible for feed system design, N2O/IPA injector sizing, and the thermal/cooling analysis of a 5 kN regeneratively-cooled chamber.",
     specs: [["Target altitude", "9 km"], ["Engine", "5 kN, regen-cooled"], ["Propellants", "N2O / IPA"], ["Team size", "40+ across 9 sub-teams"]]
