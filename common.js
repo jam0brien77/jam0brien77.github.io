@@ -154,7 +154,7 @@ function renderProjectPage() {
   for (let n = 1; n <= count; n++) {
     const path = `images/projects/${p.id}/${n}.jpg`;
     gallery.appendChild(el(`
-      <div class="gallery-shot">
+      <div class="gallery-shot${n <= (p.wideCount || 0) ? ' wide' : ''}">
         <img src="${path}" alt="${p.title} photo ${n}"
              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div class="photo-placeholder">Photo ${n} —<br>${path}</div>
