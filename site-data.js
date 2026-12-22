@@ -46,8 +46,9 @@ const PROJECTS = [
     title: "Lúin of Celtchar",
     role: "Project Lead & Propulsion Lead",
     thumb: "images/projects/luin/1.jpg",
-    galleryCount: 3,
-    tallShots: [2, 3],
+    galleryCount: 4,
+    fullShots: [1], /* uncropped, full page width */
+    tallShots: [2, 3, 4],
     report: "reports/luin.pdf",
     summary: "Ireland's first additively manufactured liquid bi-propellant rocket engine, fired at 2 kN.",
     detail: "Led an 8-person team through the full design-build-test cycle of Ireland's first additively manufactured liquid bi-propellant (N2O/IPA) rocket engine, printed in AlSi10Mg. Owned injector sizing, feed system design, and structural analysis of the 3D-printed chamber flange (FEA factor of safety ~3.9), then took the engine to a live test firing and competition entry.\n\nThe engine placed 2nd overall and won Best Newcomer at Race2Space 2026.",
