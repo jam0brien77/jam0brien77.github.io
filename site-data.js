@@ -144,7 +144,7 @@ const PROJECTS = [
     title: "AlSi10Mg at Elevated Temperature",
     role: "Self-proposed thesis",
     thumb: "images/projects/thesis/1.jpg",
-    galleryCount: 3,
+    galleryCount: 0, /* no pictures yet: raise this when they are added */
     report: "reports/thesis.pdf",
     summary: "Investigating high-temperature mechanical properties of additively manufactured AlSi10Mg.",
     detail: "Self-proposed masters thesis investigating the mechanical properties of additively manufactured AlSi10Mg at elevated temperatures, via tensile testing of dogbone samples printed in vertical, horizontal, and 45-degree build orientations. Motivated by a near-absence of published high-temperature data for the alloy, found while designing a rocket combustor — aiming to publish as a reference for the amateur liquid propulsion community.",
