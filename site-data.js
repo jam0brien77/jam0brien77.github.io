@@ -156,7 +156,7 @@ const PROJECTS = [
 const MODULES = [
   "Propulsion Systems", "Thermodynamics 1", "Aerospace Vibrations",
   "Aerodynamics 1 & 2", "Flight Mechanics", "Aircraft Flight Dynamics and Simulation", "Orbital Mechanics",
-  "Mechanics of Solids 1 & 2", "Aerospace Structures", "Materials 1",
+  "Mechanics of Solids 1 & 2", "Aerospace Structures", "Finite Element Analysis", "Non-Linear FEA", "Materials 1",
   "Aircraft Conceptual Design", "Aircraft Design", "Aircraft and Spacecraft Systems",
   "Foundations of Aircraft Leasing", "Airworthiness", "Design Build Fly 1 & 2",
   "Engineering Mathematics 1–5", "Statics", "Dynamics", "Heat Transfer", "Technical Communication for Engineers"
