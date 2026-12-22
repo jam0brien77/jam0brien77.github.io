@@ -123,9 +123,9 @@ const PROJECTS = [
     thumb: "images/projects/l1-cert/thumb.jpg",
     galleryCount: 1,
     tallShots: [1],
-    summary: "Amateur rocket with a custom ESP32 flight computer, simulated in OpenRocket.",
-    detail: "Designed and simulated an amateur high-power rocket in OpenRocket, covering motor selection, ejection delay optimisation, and fin sizing vs. nose ballast for stability margin. Built a companion ESP32-based flight computer (MicroPython, MPU-6050 IMU) logging flight data to CSV.",
-    specs: [["Simulation", "OpenRocket"], ["Flight computer", "ESP32 + MPU-6050"]]
+    summary: "Designed, built and flew a high-power rocket to 1.1 km on an H motor, earning Level 1 certification.",
+    detail: "Designed, built and flew a high-power rocket to 1.1 km on an H motor, earning my Level 1 high-power rocketry certification.\n\nSimulated the rocket in OpenRocket, covering motor selection, ejection delay optimisation, and fin sizing vs. nose ballast for stability margin. Built a companion ESP32-based flight computer (MicroPython, MPU-6050 IMU) logging flight data to CSV.",
+    specs: [["Altitude", "1.1 km"], ["Motor", "H class"], ["Result", "Level 1 certified"], ["Simulation", "OpenRocket"], ["Flight computer", "ESP32 + MPU-6050"]]
   },
   {
     id: "thesis",
