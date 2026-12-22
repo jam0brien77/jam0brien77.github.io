@@ -72,8 +72,9 @@ const PROJECTS = [
     tag: "Design, Build, Fly — University of Limerick",
     title: "Blended Wing Body Heavy-Lift UAV",
     role: "Weight, CG & Flight Stability",
-    thumb: "images/projects/dbf/1.jpg",
+    thumb: "images/projects/dbf/thumb.jpg",
     galleryCount: 3,
+    tallShots: [1],
     summary: "An 8 kg fully composite heavy-lift UAV with an unconventional blended-wing-body layout, flown twice.",
     detail: "Part of a team that designed and built a fully composite, heavy-lift UAV with an unconventional blended-wing-body configuration, built to complete a set of specified missions. The 8 kg airframe completed 2 successful flights.\n\nMy role covered weight and CG management and flight stability. I built a 1/3-scale wind tunnel model of the airframe and tested it in UL's wind tunnel to extract aerodynamic coefficients experimentally, then compared these against a CFD model to validate the aircraft's stability characteristics.",
     specs: [["Airframe", "Fully composite"], ["Configuration", "Blended wing body"], ["Weight", "8 kg"], ["Flights", "2 successful"], ["Validation", "1/3-scale wind tunnel vs. CFD"]]
