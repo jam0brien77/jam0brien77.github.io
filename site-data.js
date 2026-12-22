@@ -105,7 +105,7 @@ const PROJECTS = [
     tag: "IREC 2027 — Midland, Texas",
     title: "10 kN Solid Rocket Motor",
     role: "Mechanical Design",
-    thumb: "images/projects/solid-motor/thumb.jpg",
+    thumb: "images/projects/solid-motor/poster.jpg",
     galleryCount: 3,
     wideCount: 1,
     doubleShots: [2],
