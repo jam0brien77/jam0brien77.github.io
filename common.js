@@ -88,6 +88,8 @@ function renderAbout() {
   if (aboutImg.nextElementSibling) aboutImg.nextElementSibling.style.display = '';
   aboutImg.src = SITE.about.photo;
   document.getElementById('about-text').textContent = SITE.about.text;
+  document.getElementById('about-more-title').textContent = SITE.about.moreTitle;
+  document.getElementById('about-more-text').textContent = SITE.about.moreText;
 }
 
 /* Flat list of completed modules, rendered as small tags. */
