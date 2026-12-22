@@ -85,8 +85,8 @@ const PROJECTS = [
     role: "Structural Design & Testing",
     thumb: "images/projects/truss/thumb.jpg",
     galleryCount: 3,
-    tallShots: [1],
-    doubleShots: [2], /* uncropped, two columns wide on larger screens */
+    tallShots: [1, 2],
+    doubleShots: [3], /* uncropped, two columns wide on larger screens */
     report: "reports/truss.pdf",
     summary: "A 200 g, 40 cm carbon-fibre-rod truss built to carry maximum load — held 10.7 kN (~1.2 ton) before failure.",
     detail: "Designed and built an ultra-lightweight truss structure from carbon fibre rods and 3D-printed ABS nodes, under a strict 200 g mass budget and 40 cm length constraint, with the objective of carrying as much axial load as possible before failure.\n\nThe final design held 10.7 kN (~1.2 ton) before failing — over 5,400 times the structure's own weight.",
