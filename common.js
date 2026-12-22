@@ -151,6 +151,14 @@ function renderProjectPage() {
 
   const gallery = document.getElementById('proj-gallery');
   const count = p.galleryCount || 0;
+  if (p.video) {
+    gallery.appendChild(el(`
+      <div class="gallery-shot tall double video">
+        <video src="${p.video}" poster="${p.videoPoster || ''}" aria-label="${p.title} video"
+               autoplay muted loop playsinline controls preload="metadata"></video>
+      </div>
+    `));
+  }
   for (let n = 1; n <= count; n++) {
     const path = `images/projects/${p.id}/${n}.jpg`;
     gallery.appendChild(el(`
