@@ -106,17 +106,17 @@ const PROJECTS = [
   },
   {
     id: "solid-motor",
-    tag: "IREC, Spaceport America",
+    tag: "IREC 2027 — Midland, Texas",
     title: "10 kN Solid Rocket Motor",
-    role: "Contributor",
+    role: "Mechanical Design",
     thumb: "images/projects/solid-motor/thumb.jpg",
     galleryCount: 3,
     wideCount: 1,
     doubleShots: [2],
     report: "reports/solid-motor.pdf",
-    summary: "Contributed to a 10 kN solid motor fielded at IREC in Texas.",
-    detail: "Contributed to the development of a 10 kN solid rocket motor fielded at the Intercollegiate Rocket Engineering Competition (IREC), Spaceport America, Texas.",
-    specs: [["Thrust", "10 kN"], ["Competition", "IREC"], ["Location", "Spaceport America, TX"]]
+    summary: "Mechanical design of a 10 kN solid rocket motor, due to fly at IREC 2027 in Texas.",
+    detail: "Designed the mechanical parts of a 10 kN solid rocket motor, due to fly at the International Rocket Engineering Competition (IREC) in Midland, Texas, in June 2027.\n\nMy work covers casing wall thickness, bolt sizing and bolted-joint failure modes, and O-ring selection.",
+    specs: [["Thrust", "10 kN"], ["My scope", "Casing, bolted joints, O-ring seals"], ["Competition", "IREC 2027"], ["Location", "Midland, Texas"], ["Status", "In development"]]
   },
   {
     id: "l1-cert",
