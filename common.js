@@ -151,6 +151,7 @@ function renderProjectPage() {
 
   const gallery = document.getElementById('proj-gallery');
   const count = p.galleryCount || 0;
+  if (p.galleryWidth) gallery.style.maxWidth = p.galleryWidth + 'px';
   if (p.video) {
     gallery.appendChild(el(`
       <div class="gallery-shot tall double video">

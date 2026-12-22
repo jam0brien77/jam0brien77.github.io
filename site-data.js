@@ -88,6 +88,7 @@ const PROJECTS = [
     title: "Ultra-Lightweight Carbon Fibre Truss Structure",
     role: "Structural Design & Testing",
     thumb: "images/projects/truss/thumb.jpg",
+    galleryWidth: 640, /* optional: max gallery width in px */
     galleryCount: 3,
     tallShots: [1, 2],
     doubleShots: [3], /* uncropped, two columns wide on larger screens */
