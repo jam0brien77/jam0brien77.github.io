@@ -34,16 +34,20 @@ function renderHero() {
   });
 }
 
-/* Builds a stack of hero photos inside #hero-photo-frame and crossfades
+/* Builds a stack of photos inside a frame (home and About pages) and crossfades
    between them on a timer. Images that fail to load (not uploaded yet)
    quietly drop out of the rotation; if every one fails, the frame's
    existing placeholder is shown instead — same "nothing looks broken
    while filling it in" behaviour as the project galleries. */
 function renderHeroPhotos() {
-  const frame = document.getElementById('hero-photo-frame');
+  crossfadePhotos('hero-photo-frame', SITE.hero.photos);
+}
+
+function crossfadePhotos(frameId, photos) {
+  const frame = document.getElementById(frameId);
   if (!frame) return;
   const placeholder = frame.querySelector('.photo-placeholder');
-  const sources = SITE.hero.photos || [];
+  const sources = photos || [];
 
   const slots = sources.map((src, i) => {
     const img = document.createElement('img');
@@ -83,10 +87,7 @@ function renderHeroPhotos() {
 
 function renderAbout() {
   if (!document.getElementById('about-text')) return;
-  const aboutImg = document.getElementById('about-photo');
-  aboutImg.style.display = '';
-  if (aboutImg.nextElementSibling) aboutImg.nextElementSibling.style.display = '';
-  aboutImg.src = SITE.about.photo;
+  crossfadePhotos('about-photo-frame', SITE.about.photos);
   document.getElementById('about-text').textContent = SITE.about.text;
   document.getElementById('about-more-title').textContent = SITE.about.moreTitle;
   document.getElementById('about-more-text').textContent = SITE.about.moreText;

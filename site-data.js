@@ -38,7 +38,8 @@ const SITE = {
     ]
   },
   about: {
-    photo: "images/hero/about.jpg",
+    /* Fades between these in order, looping. */
+    photos: ["images/about/1.jpg", "images/about/2.jpg"],
     text: "Final-year M.Eng Aeronautical Engineering student at the University of Limerick with a strong passion for propulsion and space.\n\nLed the project team of Ireland's first additively manufactured rocket engine. Currently leading a team of 40+ students developing a 9 km liquid rocket flight vehicle (EuRoC 2027) and CTO of a 130+ member rocketry society.\n\nI combine hands-on test engineering with large-team technical leadership, reinforced by space-sector experience at DLR (German Aerospace Center) on NASA's GRACE-C climate mission.",
     moreTitle: "Access to space, for all",
     moreText: "I study Aeronautical Engineering at the University of Limerick and am set to graduate with my M.Eng in May 2027.\n\nI love space, and I'm passionate about building access to space for all."
