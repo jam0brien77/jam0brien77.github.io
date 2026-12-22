@@ -120,8 +120,9 @@ const PROJECTS = [
     tag: "Personal Project",
     title: "Level 1 High-Power Rocketry Certification",
     role: "Solo build",
-    thumb: "images/projects/l1-cert/1.jpg",
-    galleryCount: 3,
+    thumb: "images/projects/l1-cert/thumb.jpg",
+    galleryCount: 1,
+    tallShots: [1],
     summary: "Amateur rocket with a custom ESP32 flight computer, simulated in OpenRocket.",
     detail: "Designed and simulated an amateur high-power rocket in OpenRocket, covering motor selection, ejection delay optimisation, and fin sizing vs. nose ballast for stability margin. Built a companion ESP32-based flight computer (MicroPython, MPU-6050 IMU) logging flight data to CSV.",
     specs: [["Simulation", "OpenRocket"], ["Flight computer", "ESP32 + MPU-6050"]]
