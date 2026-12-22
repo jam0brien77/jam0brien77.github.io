@@ -13,6 +13,10 @@
    appears automatically, no code changes needed.
    ===================================================================== */
 
+/* Raise this by 1 whenever an existing image file is replaced, so
+   visitors' browsers fetch the new picture instead of a saved copy. */
+const IMAGE_VERSION = 2;
+
 const SITE = {
   hero: {
     tagline: "AERONAUTICAL ENGINEER — LIQUID ROCKET PROPULSION",

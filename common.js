@@ -115,7 +115,7 @@ function renderProjects() {
   PROJECTS.forEach((p) => {
     const card = el(`
       <a href="project.html?id=${encodeURIComponent(p.id)}" class="card-sm proj-card">
-        <div class="proj-thumb"><img src="${p.thumb}" alt="${p.title}" onerror="this.parentElement.style.display='none'"></div>
+        <div class="proj-thumb"><img src="${p.thumb}?v=${IMAGE_VERSION}" alt="${p.title}" onerror="this.parentElement.style.display='none'"></div>
         <div class="proj-tag mono">${p.tag}</div>
         <h4 style="font-size:16px;margin-top:6px;margin-bottom:8px">${p.title}</h4>
         <p style="margin:0;font-size:14px;line-height:1.55;color:var(--muted)">${p.summary}</p>
@@ -166,7 +166,7 @@ function renderProjectPage() {
     const path = `images/projects/${p.id}/${n}.jpg`;
     gallery.appendChild(el(`
       <div class="gallery-shot${n <= (p.wideCount || 0) ? ' wide' : ''}${(p.tallShots || []).includes(n) ? ' tall' : ''}${(p.doubleShots || []).includes(n) ? ' tall double' : ''}${(p.fullShots || []).includes(n) ? ' tall full' : ''}">
-        <img src="${path}" alt="${p.title} photo ${n}"
+        <img src="${path}?v=${IMAGE_VERSION}" alt="${p.title} photo ${n}"
              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
         <div class="photo-placeholder">Photo ${n} —<br>${path}</div>
       </div>
